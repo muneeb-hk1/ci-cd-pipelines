@@ -1,0 +1,13 @@
+# This file is named lint.yml
+# But inside you can write ANYTHING
+name: Code Quality Check    ← this name shows on GitHub UI
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - run: npm run build # you can run build here too
+      - run: npm run test # or tests
+      - run: npm run lint # or lint
